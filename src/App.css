@@ -1,0 +1,35 @@
+.home-container{
+    display: flex;
+    padding: 20px;
+    margin: 0;
+    align-items: center;
+    justify-content: space-between;
+    line-height: 23px;
+    font-weight: 500;
+    border-bottom: .5px solid rgb(216, 214, 214);
+    font-family:system-ui,'Segoe UI','Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.home-container > img{
+    height: 250px;
+    width: 200px;
+}
+
+.home-bt{
+    background-color: rgb(15, 153, 15);
+    color: white;
+    border-radius: 4px;
+    height: 25px;
+    width: 50px;
+    font-weight: 800;
+    border: none;
+}
+
+.detail{
+    line-height: 10px;
+}
+
+.detail > h4{
+    color:rgb(36, 156, 36);
+    font-weight: 900;
+}
